@@ -1,15 +1,16 @@
-// https://leetcode.com/problems/search-insert-position/description/
-
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
-	a := []int{1, 3, 5, 6}
-	fmt.Println(Run(a, 7))
+	fmt.Println(run())
 }
 
-func Run(nums []int, target int) int {
+func run() int {
+	nums := []int{1, 3, 5, 6}
+	target := 7
 	if len(nums) == 0 {
 		return -1
 	}
